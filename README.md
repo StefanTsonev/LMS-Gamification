@@ -96,7 +96,6 @@ Login, page view или време в платформата не са дост�
 - Virtual currency, rewards shop или loot boxes.
 - Наказателни streak механики.
 - Промяна на правилата за assessments и certificates.
-- Задължително добавяне на AI feature в продукта.
 - Замяна на доброто съдържание и преподавателската подкрепа.
 
 ---
